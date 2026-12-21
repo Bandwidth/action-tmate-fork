@@ -14,4 +14,5 @@ metadata:
 spec:
   type: GitHub Action
   owner: github/band-swi
+  system: swi-tmate-server
   lifecycle: Available
